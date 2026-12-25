@@ -1,0 +1,10 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(CURL)
+
+# nlohmann_json may be provided as a package; if not, the exported target will
+# already carry the include path fallback used at build time.
+find_dependency(nlohmann_json QUIET)
+
+include("${CMAKE_CURRENT_LIST_DIR}/elasticppTargets.cmake")

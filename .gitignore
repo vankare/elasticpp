@@ -1,0 +1,21 @@
+# Build directories
+/build/
+/cmake-build-*/
+/out/
+
+# CMake local files (in-source builds)
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/Makefile
+/compile_commands.json
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
